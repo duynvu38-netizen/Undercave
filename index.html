@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <title>UNDERCAVE - Full Edition</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <button id="settingsBtn">⚙ Cài đặt</button>
+        <button id="fsBtn">⛶ Toàn màn hình</button>
+    </div>
+
+    <div id="settingsModal" class="modal hidden">
+        <div class="modal-box">
+            <h2>⚙ CÀI ĐẶT GAME</h2>
+            <button id="toggleMobileBtn" class="set-btn">📱 Tay cầm Mobile: TẮT</button>
+            <button id="toggleSoundBtn" class="set-btn">🔊 Âm thanh 8-bit: BẬT</button>
+            <p class="set-tip">• Chơi trên iPhone / Android: Bật Tay cầm Mobile và xoay ngang màn hình để chơi sướng nhất!<br>• Trên PC: Bấm [Ctrl + Alt + [] để mở Admin Test Game.</p>
+            <button id="closeSettingsBtn" class="set-btn close-btn">ĐÓNG</button>
+        </div>
+    </div>
+
+    <div id="gameContainer" class="game-container">
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+    </div>
+
+    <div id="mobileControls" class="mobile-controls hidden">
+        <div id="dpad" class="dpad">
+            <button class="dpad-btn up" data-code="ArrowUp">▲</button>
+            <button class="dpad-btn left" data-code="ArrowLeft">◀</button>
+            <button class="dpad-btn right" data-code="ArrowRight">▶</button>
+            <button class="dpad-btn down" data-code="ArrowDown">▼</button>
+        </div>
+        <div class="action-pad">
+            <button class="act-btn btn-c" data-code="KeyC">C</button>
+            <button class="act-btn btn-x" data-code="KeyX">X</button>
+            <button class="act-btn btn-z" data-code="KeyZ">Z</button>
+        </div>
+    </div>
+
+    <script src="battle.js"></script>
+    <script src="world.js"></script>
+    <script src="game.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
